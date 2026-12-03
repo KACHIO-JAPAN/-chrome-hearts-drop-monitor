@@ -1,12 +1,13 @@
 {
-  "checked_at_utc": "2026-12-03T18:00:16.162626+00:00",
+  "checked_at_utc": "2026-12-03T21:55:32.099665+00:00",
   "categories": [],
   "delivered_observation_ids": [
     "official-nav-20261109-1144-scarf",
     "official-nav-20261109-1144-slippers",
     "official-nav-20261113-0522-eyewear",
     "official-nav-20261119-1825-hoodie",
-    "official-nav-20261203-0407-hat"
+    "official-nav-20261203-0407-hat",
+    "official-nav-20261204-0653-hat"
   ],
   "products": {
     "https://www.chromehearts.com/baccarat/tumbler/174132CRYXXX015.html": "$2,625",
