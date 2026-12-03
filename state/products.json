@@ -1,8 +1,6 @@
 {
-  "checked_at_utc": "2026-12-02T19:21:08.049288+00:00",
-  "categories": [
-    "hat"
-  ],
+  "checked_at_utc": "2026-12-03T18:00:16.162626+00:00",
+  "categories": [],
   "delivered_observation_ids": [
     "official-nav-20261109-1144-scarf",
     "official-nav-20261109-1144-slippers",
@@ -39,7 +37,7 @@
     "https://www.chromehearts.com/scents/22-soap-on-a-rope/179527XXXXXX273.html": "$90",
     "https://www.chromehearts.com/scents/33-soap-on-a-rope/179527XXXXXX274.html": "$90",
     "https://www.chromehearts.com/scents/22-scented-candle-220g/162045CRYXXX273.html": "$500",
-    "https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html": "$500",
+    "https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html": "Sold Out",
     "https://www.chromehearts.com/scents/22-scented-candle-refill-200g/175740XXXXXX273.html": "$150",
     "https://www.chromehearts.com/scents/33-scented-candle-refill-200g/175740XXXXXX274.html": "$150",
     "https://www.chromehearts.com/scents/22-scented-candle-100g/172571CRYXXX273.html": "$180",
