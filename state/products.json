@@ -1,6 +1,8 @@
 {
-  "checked_at_utc": "2026-12-14T10:40:14.898543+00:00",
-  "categories": [],
+  "checked_at_utc": "2026-12-15T07:59:00.795740+00:00",
+  "categories": [
+    "silichrome"
+  ],
   "delivered_observation_ids": [
     "official-nav-20261109-1144-scarf",
     "official-nav-20261109-1144-slippers",
